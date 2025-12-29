@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        Các thẻ dùng để tạo form
+            1. form
+            2. input : thêm ô nhập dữ lệu
+                + placeholder : gợi ý thông tin cần nhập
+                + type : định kiểu dữ liệu mặc định là text
+                    - text
+                    - password
+                    - email
+                    - date
+                    - radio
+                    - checkbox
+                    - tel
+                    - number
+                    - range
+                    - color
+                + value : giá trị người dùng nhập để gửi lên server
+                + name : tên của ô nhập dữ liệu, dùng để phân biệt các ô với nhau
+                + id : định danh của ô nhập dữ liệu, dùng để liên kết với thẻ lable
+            3. lable/span : nhãn cho ô nhập dữ liệu
+        Các thuôc tính trong form
+            1. action : địa chỉ xử lý dữ liệu khi submit
+            2. method : phương thức gửi dữ liệu
+                + get : 
+                + post
+            3. select - option
+            
+    -->
+    <form action="" method="post">
+        <span>Họ và tên:</span>
+        <input type="text" placeholder="Nhập họ và tên">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Nhập email">
+        <br><br>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Nam</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Nữ</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Khác</label>
+        <br><br>
+
+        <p>Chọn sở thích:</p>
+            <input type="checkbox" id="music" name="hobby" value="music">
+            <label for="music">Âm nhạc</label>
+            <input type="checkbox" id="sports" name="hobby" value="sports">
+            <label for="sports">Thể thao</label>
+            <input type="checkbox" id="travel" name="hobby" value="travel">
+            <label for="travel">Du lịch</label>
+        <br><br>
+
+        <input type="range" max="100" value="90">
+        <br><br>
+
+        <select>
+            <option value="option1">Option 1</option>
+            <option value="option2">Option 2</option>
+            <option value="option3">Option 3</option>
+        </select>
+        <br><br>
+
+        <textarea ></textarea>
+
+    </form>
+</body>
+</html>

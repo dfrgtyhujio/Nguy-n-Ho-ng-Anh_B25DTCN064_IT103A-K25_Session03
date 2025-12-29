@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h2>Đăng ký sinh viên mới</h2>
+
+        <label for="hoten">Họ và tên</label>
+        <input type="text" id="hoten" name="hoten">
+        <br><br>
+
+        <label for="ngaysinh">Ngày sinh đầy đủ</label>
+        <input type="date" id="ngaysinh" name="ngaysinh">
+        <br><br>
+
+        <label for="thangnamnhaphoc">Tháng và năm nhập học</label>
+        <input type="month" id="thangnamnhaphoc" name="thangnamnhaphoc">
+        <br><br>
+
+        <label for="thoigian">Thời gian học</label>
+        <input type="time" id="thoigian" name="thoigian">
+        <br><br>
+
+        <label for="gioitinh">Giới tính</label>
+        <input type="radio" id="nam" name="gioitinh" value="nam">
+        <label for="nam">Nam</label>
+        <input type="radio" id="nu" name="gioitinh" value="nu">
+        <label for="nu">Nữ</label>
+        <input type="radio" id="khac" name="gioitinh" value="khac">
+        <label for="khac">Khác</label>
+        <br><br>
+
+        <label for="email">Email sinh viên</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <label for="matkhau">Mật khẩu</label>
+        <input type="password" id="matkhau" name="matkhau">
+        <br><br>
+
+        <label for="muctieu">Mục tiêu học tập</label>
+        <textarea name="muctieu" cols="40" rows="5"></textarea>
+        <br><br>
+
+        <label for="coso">Cơ sở</label>
+        <select name="coso">
+            <option value="Hà Nội">Hà Nội</option>
+            <option value="Hồ Chí Minh">Hồ Chí Minh</option>
+        </select>
+        <br><br>
+
+        <label for="anh">Ảnh thẻ sinh viên</label>
+        <input type="file" id="anh" name="anh">
+        <br><br>
+
+        <label for="monhoc">Môn học yêu thích</label>
+        <input type="checkbox" id="toan" name="monhoc" value="toan">
+        <label for="toan">Toán học</label>
+        <input type="checkbox" id="laptrinh" name="monhoc" value="laptrinh">
+        <label for="laptrinh">Lập trình</label>
+        <input type="checkbox" id="tienganh" name="monhoc" value="tienganh">
+        <label for="tienganh">Tiếng Anh</label>
+        <input type="checkbox" id="vatly" name="monhoc" value="vatly">
+        <label for="vatly">Vật lý</label>
+        <br><br>
+
+        <label for="tiendo">Tiến độ học tập</label>
+        <input type="range" id="tiendo" name="tiendo">
+        <br><br>
+
+        <label for="namhoc">Năm học thứ</label>
+        <input type="number" id="namhoc" name="namhoc">
+        <br><br>
+
+        <label for="timkiem">Tìm kiếm khóa học</label>
+        <input type="text" id="timkiem" name="timkiem">
+        <br><br>
+
+        <label for="mausac">Màu sắc yêu thích</label>
+        <input type="color" id="mausac" name="mausac">
+        <br><br>
+        
+        <button type="button">Hủy</button>
+        <button type="reset">Làm mới</button>
+        <button type="submit">Gửi</button>
+        
+    </form>
+</body>
+</html>
